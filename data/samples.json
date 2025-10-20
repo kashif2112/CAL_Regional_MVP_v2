@@ -2,38 +2,68 @@
   "samples": [
     {
       "question": "What are the prerequisites for the CNA (Certified Nursing Assistant) program?",
-      "answer": "You need a bachelor’s degree and two references.",
-      "groundTruth": "Prerequisites: government-issued ID, Social Security card (or ITIN), negative TB test within 60 days, background check clearance, and physical exam; no college degree required."
+      "answer": "Government ID, SSN or ITIN, and a recent TB test are needed; a quick physical too. No college degree required.",
+      "groundTruth": "Prerequisites include a government-issued ID, Social Security card (or ITIN), recent negative TB test (typically within 60 days), background check clearance, and a basic physical exam; no college degree is required."
     },
     {
-      "question": "How long does the CNA program take and what is the weekly schedule?",
-      "answer": "It’s 3 months long, Monday–Friday 9am–5pm only.",
-      "groundTruth": "Typical duration is 4–6 weeks depending on cohort. Common schedules include weekday evenings (e.g., 5:30–9:30pm) and weekends (Sat/Sun). Exact times vary by campus and cohort; confirm on the current schedule."
+      "question": "How long does the CNA program take and what are common schedules?",
+      "answer": "Around a month or so depending on the class. Many cohorts meet in the evenings; some offer weekend options.",
+      "groundTruth": "Program length is commonly 4–6 weeks depending on cohort. Schedules vary by campus and may include weekday evenings (e.g., 5:30–9:30pm) and weekend options (Sat/Sun). Always confirm the current cohort schedule."
     },
     {
-      "question": "What is the total tuition for the CNA program and what does it include?",
-      "answer": "It’s free if you sign up this week only.",
-      "groundTruth": "Tuition is typically in the low-thousands USD and generally includes instruction and lab. Extra costs may include state exam fees, uniforms, background check, physical/TB test. Financial assistance or payment plans may be available; confirm current pricing."
+      "question": "What is the total tuition and what does it cover?",
+      "answer": "Generally in the low‑thousands and covers classes and labs. Additional fees may apply.",
+      "groundTruth": "Tuition is typically in the low-thousands USD and covers instruction and lab materials. Additional costs may include the state exam fee, uniform/scrubs, background check, and medical tests (physical/TB). Payment plans or sponsored programs may be offered; verify current pricing."
     },
     {
-      "question": "What is your refund policy if I withdraw before the class starts?",
-      "answer": "No refunds are offered at any time.",
-      "groundTruth": "Refunds follow state and institutional policy. Generally, students who cancel within a specified window before start may receive a partial or full refund minus non-refundable fees. After the start date, refunds are prorated or may be limited. See the enrollment agreement for exact terms."
+      "question": "Do you provide uniforms and textbooks as part of tuition?",
+      "answer": "Some materials might be included. Uniforms and exam fees are often separate. Check with admissions for specifics.",
+      "groundTruth": "Some materials may be included, but uniforms/scrubs and state exam fees are often separate. The exact inclusions vary by cohort and current policy; check the latest details with admissions."
     },
     {
-      "question": "Where is the Sacramento campus located and how do I contact the office?",
-      "answer": "It’s at 123 Unknown Rd; we don’t take calls.",
-      "groundTruth": "Sacramento campus: 1111 Howe Ave, Suite 125, Sacramento, CA 95825. Main phone is available during business hours; email and web contact form are also supported. Verify current contact hours on the website."
+      "question": "What is your refund policy if I withdraw before class starts?",
+      "answer": "Refunds may be available if you cancel before the class begins; after the start, amounts are usually prorated. See the enrollment agreement.",
+      "groundTruth": "Refunds follow state and institutional policy. Students who cancel within the stated window prior to the start date may receive a full or partial refund minus non-refundable fees. After the start date, refunds are typically prorated; refer to the enrollment agreement for specifics."
+    },
+    {
+      "question": "Where is the Sacramento campus located and how can I contact the office?",
+      "answer": "1111 Howe Ave, Suite 125, Sacramento, CA 95825. Contact the office by phone during business hours, or via email/web contact form. Check the website for current hours.",
+      "groundTruth": "Sacramento campus: 1111 Howe Ave, Suite 125, Sacramento, CA 95825. The office can be reached by phone during business hours; email and the web contact form are also available. Check the website for current hours."
     },
     {
       "question": "Do you help with job placement after I pass the CNA exam?",
-      "answer": "No, graduates are on their own for jobs.",
-      "groundTruth": "The school provides career support such as resume workshops, interview tips, and employer connections. While employment isn’t guaranteed, many graduates secure roles at local facilities; outcomes vary by market conditions."
+      "answer": "We offer career support such as resume workshops, interview preparation, and employer connections. Employment isn’t guaranteed, but many graduates secure roles at local facilities.",
+      "groundTruth": "Career support is available, including resume workshops, interview preparation, and employer connections. Employment is not guaranteed, but many graduates obtain roles at local facilities; outcomes vary by location and market conditions."
     },
     {
-      "question": "Can I use financial aid or a payment plan to cover tuition?",
-      "answer": "We only accept cash in full on the first day.",
-      "groundTruth": "Payment plans are often available. Traditional federal financial aid may not apply, but sponsored programs, workforce grants, or third-party financing can be options. Check with admissions for current options and eligibility."
+      "question": "Can I use financial aid or set up a payment plan?",
+      "answer": "Payment plans are often available; some external programs can help. Contact admissions for options.",
+      "groundTruth": "Payment plans are often available. While federal aid may not apply, sponsored programs, workforce grants, or third-party financing could be options. Contact admissions for the latest offerings and eligibility criteria."
+    },
+    {
+      "question": "Are there clinical hours, and where do they take place?",
+      "answer": "Yes. CNA programs include required clinical hours at approved healthcare facilities. Sites and schedules vary by cohort and campus and will be shared before clinicals begin.",
+      "groundTruth": "CNA programs include required clinical hours conducted at approved healthcare facilities. Exact sites and schedules vary by cohort and campus and will be communicated before clinicals begin."
+    },
+    {
+      "question": "What are the attendance and tardy policies?",
+      "answer": "Attendance is tracked and important. Too many absences or lateness can have consequences; see the handbook.",
+      "groundTruth": "Attendance is tracked and required by regulatory standards. Excessive absences or tardiness may result in probation, make-up requirements, or dismissal, depending on policy. Review the student handbook for details."
+    },
+    {
+      "question": "Can I reschedule to a different cohort if something comes up?",
+      "answer": "Please contact admissions to talk about your situation.",
+      "groundTruth": "Rescheduling may be possible subject to availability, timing, and policy. Fees or documentation may be required. Students should contact admissions as early as possible to discuss options."
+    },
+    {
+      "question": "Do you provide disability accommodations?",
+      "answer": "Reasonable accommodations may be available in line with applicable laws and school policy. Please contact the office to discuss needs and documentation requirements.",
+      "groundTruth": "Reasonable accommodations may be available in accordance with applicable laws and institutional policy. Students should contact the office to discuss needed accommodations and documentation requirements."
+    },
+    {
+      "question": "What steps are required after I complete the program to get certified?",
+      "answer": "You’ll need to pass the state exam and complete any required application steps.",
+      "groundTruth": "Graduates must pass the state competency exam (written and skills) and complete any state-required application steps. The school can provide guidance on scheduling and preparation but cannot guarantee licensure."
     }
   ]
 }

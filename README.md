@@ -6,7 +6,7 @@ A small, modular MVP that evaluates chatbot answers against ground truth using a
 - Minimal dependencies, modular structure (`src/evaluator/*`).
 - Pluggable LLM client using `langchain-nvidia-ai-endpoints` `ChatNVIDIA`.
 - Deterministic CLI runner with JSON, CSV, and HTML outputs.
-- Mock mode for offline runs (no API calls).
+ 
 
 ### Project Structure
 ```
@@ -45,21 +45,20 @@ pip install -r requirements.txt
 ```
 
 ### Configuration (.env)
-- `NVIDIA_API_KEY`: required for real LLM runs (omit if `MOCK_MODE=true`)
+- `NVIDIA_API_KEY`: required
 - `NVIDIA_MODEL`: default `openai/gpt-oss-120b`
 - `NVIDIA_TEMPERATURE`: default `1`
 - `NVIDIA_TOP_P`: default `1`
 - `NVIDIA_MAX_TOKENS`: default `4096`
-- `MOCK_MODE`: default `false` (set to `true` to disable API calls)
+ 
 
-Example `.env` for real runs:
+Example `.env`:
 ```
 NVIDIA_API_KEY=nvapi-************************
 NVIDIA_MODEL=openai/gpt-oss-120b
 NVIDIA_TEMPERATURE=1
 NVIDIA_TOP_P=1
 NVIDIA_MAX_TOKENS=4096
-MOCK_MODE=false
 ```
 
 ### Input Format
@@ -85,15 +84,9 @@ python -m src.cli data/samples.json --out reports/report.json
 ```
 - JSON + CSV + HTML:
 ```
-python -m src.cli data/samples.json \
-  --out reports/report.json \
-  --csv reports/report.csv \
-  --html reports/report.html
+python -m src.cli data/samples.json --out reports/report.json --csv reports/report.csv --html reports/report.html
 ```
-- Mock mode (no API calls): set in `.env`:
-```
-MOCK_MODE=true
-```
+ 
 
 ### Outputs
 - JSON (`reports/report.json`): machine-readable results and aggregates
@@ -119,5 +112,22 @@ MOCK_MODE=true
 ### Timeboxing & MVP Decisions
 - Limited scope: small sample set, strict JSON schema, lightweight aggregation, and simple reporters to meet the 3–4 hour MVP target.
 
-
+### Potential Features / Roadmap (Senior Engineer View)
+- Configurable rubric and weights: define additional metrics (e.g., factuality, safety) and per-metric weights.
+- Calibration and consistency: multi-judge ensembling, majority voting, and annotator-agreement style checks (Krippendorff’s alpha).
+- Confidence estimation: ask the judge for confidence; cross-check with rule-based heuristics for low-confidence flags.
+- Strict schema enforcement: JSON Schema validation with auto-retry/repair when outputs deviate; deterministic formatting guards.
+- Dataset management: dataset versioning, splits (train/dev/test), golden sets, and regression evaluation suite.
+- Persistence & lineage: store inputs/outputs/metrics in a DB with run IDs, dataset IDs, and model versions for auditability.
+- Observability: structured logs, metrics (latency, cost, tokens), tracing, and dashboards; request/response sampling with PII redaction.
+- Cost controls: per-run quotas, rate limiting, adaptive batching, and cache hits (content-addressable cache).
+- Model strategy: model/version pinning, A/B routing, failover models, and automatic backoff/retry on provider errors.
+- Security & governance: secrets management, RBAC, SSO, signed artifacts, tamper-evident reports, data retention policies.
+- UI/UX: lightweight web dashboard to upload datasets, run evaluations, compare runs, and download reports.
+- Output formats: Parquet export, Markdown summary, and signed PDF report; per-metric histograms and sparkline trends.
+- API service: REST/GraphQL endpoints to submit jobs and retrieve results; async job queue (e.g., Celery/RQ) for large runs.
+- Advanced prompting: guardrails for jailbreaks, prompt templates library, and adversarial tests (prompt injection suites).
+- Internationalization & bias checks: multilingual prompts, fairness metrics, and dataset stratification.
+- Human-in-the-loop: reviewer UI to override scores, attach notes, and create new golden samples.
+- Packaging & release: container image, Helm chart, Terraform module, CI/CD with quality gates and rollback.
 

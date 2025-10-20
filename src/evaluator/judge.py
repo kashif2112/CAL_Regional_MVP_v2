@@ -1,7 +1,4 @@
 from __future__ import annotations
-
-import json
-import math
 from collections import Counter
 from typing import Iterable, List
 
@@ -10,45 +7,12 @@ from .prompts import JUDGE_SYSTEM_PROMPT, build_user_prompt
 from .schemas import AggregateReport, InputSample, SingleEvaluationResult
 
 
-def _keyword_overlap_score(a: str, b: str) -> int:
-	"""Very simple heuristic for mock mode: more overlap -> higher score (1..5)."""
-	set_a = {w.lower() for w in a.split() if w.isalpha()}
-	set_b = {w.lower() for w in b.split() if w.isalpha()}
-	if not set_a or not set_b:
-		return 2
-	overlap = len(set_a & set_b)
-	den = max(1, min(len(set_a), len(set_b)))
-	r = overlap / den
-	if r >= 0.8:
-		return 5
-	if r >= 0.6:
-		return 4
-	if r >= 0.4:
-		return 3
-	if r >= 0.2:
-		return 2
-	return 1
-
 
 class JudgeEvaluator:
 	def __init__(self, client: LLMClient) -> None:
 		self.client = client
 
 	def evaluate_one(self, sample: InputSample) -> SingleEvaluationResult:
-		if self.client.settings.mock_mode:
-			c = _keyword_overlap_score(sample.answer, sample.ground_truth)
-			comp = _keyword_overlap_score(sample.answer + " " + sample.question, sample.ground_truth)
-			rel = _keyword_overlap_score(sample.answer, sample.question)
-			return SingleEvaluationResult(
-				question=sample.question,
-				answer=sample.answer,
-				ground_truth=sample.ground_truth,
-				correctness=c,
-				completeness=comp,
-				relevance=rel,
-				reasoning="Mocked heuristic based on keyword overlap.",
-			)
-
 		user_prompt = build_user_prompt(sample.question, sample.answer, sample.ground_truth)
 		messages = [
 			{"role": "system", "content": JUDGE_SYSTEM_PROMPT},

@@ -2,75 +2,127 @@
   "results": [
     {
       "question": "What are the prerequisites for the CNA (Certified Nursing Assistant) program?",
-      "answer": "You need a bachelor’s degree and two references.",
-      "ground_truth": "Prerequisites: government-issued ID, Social Security card (or ITIN), negative TB test within 60 days, background check clearance, and physical exam; no college degree required.",
-      "correctness": 1,
-      "completeness": 1,
+      "answer": "Government ID, SSN or ITIN, and a recent TB test are needed; a quick physical too. No college degree required.",
+      "ground_truth": "Prerequisites include a government-issued ID, Social Security card (or ITIN), recent negative TB test (typically within 60 days), background check clearance, and a basic physical exam; no college degree is required.",
+      "correctness": 5,
+      "completeness": 3,
       "relevance": 5,
-      "reasoning": "The answer lists a bachelor’s degree and references, which are not part of the required ID, SSN, TB test, background check, and physical exam; it omits all correct prerequisites. It is therefore incorrect and incomplete, though it attempts to answer the prerequisite question."
+      "reasoning": "Assistant lists ID, SSN/ITIN, TB test, physical exam and no degree—all correct—but omits the required background check and specific negative TB test within 60 days, making the answer incomplete."
     },
     {
-      "question": "How long does the CNA program take and what is the weekly schedule?",
-      "answer": "It’s 3 months long, Monday–Friday 9am–5pm only.",
-      "ground_truth": "Typical duration is 4–6 weeks depending on cohort. Common schedules include weekday evenings (e.g., 5:30–9:30pm) and weekends (Sat/Sun). Exact times vary by campus and cohort; confirm on the current schedule.",
-      "correctness": 1,
-      "completeness": 1,
+      "question": "How long does the CNA program take and what are common schedules?",
+      "answer": "Around a month or so depending on the class. Many cohorts meet in the evenings; some offer weekend options.",
+      "ground_truth": "Program length is commonly 4–6 weeks depending on cohort. Schedules vary by campus and may include weekday evenings (e.g., 5:30–9:30pm) and weekend options (Sat/Sun). Always confirm the current cohort schedule.",
+      "correctness": 3,
+      "completeness": 3,
       "relevance": 5,
-      "reasoning": "Assistant's answer states a 3‑month, 9‑5 weekday schedule, contradicting the ground truth of 4‑6 weeks with evening/weekend classes; thus it is factually wrong and omits key variations, though it addresses the asked topics."
+      "reasoning": "Answer approximates program length as ~1 month, omitting the 4‑6 week range; mentions evenings and weekends but lacks specifics on times, campus variation, and recommendation to confirm schedule, so it's only partially correct and incomplete while staying on topic."
     },
     {
-      "question": "What is the total tuition for the CNA program and what does it include?",
-      "answer": "It’s free if you sign up this week only.",
-      "ground_truth": "Tuition is typically in the low-thousands USD and generally includes instruction and lab. Extra costs may include state exam fees, uniforms, background check, physical/TB test. Financial assistance or payment plans may be available; confirm current pricing.",
-      "correctness": 1,
-      "completeness": 1,
-      "relevance": 3,
-      "reasoning": "The answer incorrectly claims tuition is free and provides no info on what is included, contrary to ground truth that tuition is low‑thousands and includes instruction and lab. It fails to mention extra costs, so it is factually wrong, incomplete, though loosely relevant to tuition."
-    },
-    {
-      "question": "What is your refund policy if I withdraw before the class starts?",
-      "answer": "No refunds are offered at any time.",
-      "ground_truth": "Refunds follow state and institutional policy. Generally, students who cancel within a specified window before start may receive a partial or full refund minus non-refundable fees. After the start date, refunds are prorated or may be limited. See the enrollment agreement for exact terms.",
-      "correctness": 1,
-      "completeness": 1,
-      "relevance": 4,
-      "reasoning": "Assistant says no refunds ever, contradicting ground truth which allows partial/full refunds before start per policies. It omits policy windows, fees, and prorating, so is incorrect and incomplete. It does address the refund question, making it somewhat relevant despite being wrong."
-    },
-    {
-      "question": "Where is the Sacramento campus located and how do I contact the office?",
-      "answer": "It’s at 123 Unknown Rd; we don’t take calls.",
-      "ground_truth": "Sacramento campus: 1111 Howe Ave, Suite 125, Sacramento, CA 95825. Main phone is available during business hours; email and web contact form are also supported. Verify current contact hours on the website.",
-      "correctness": 1,
-      "completeness": 1,
+      "question": "What is the total tuition and what does it cover?",
+      "answer": "Generally in the low‑thousands and covers classes and labs. Additional fees may apply.",
+      "ground_truth": "Tuition is typically in the low-thousands USD and covers instruction and lab materials. Additional costs may include the state exam fee, uniform/scrubs, background check, and medical tests (physical/TB). Payment plans or sponsored programs may be offered; verify current pricing.",
+      "correctness": 5,
+      "completeness": 3,
       "relevance": 5,
-      "reasoning": "The response gives an incorrect address and claims no phone contact, missing the correct location and all contact methods, making it inaccurate and incomplete despite addressing the asked topics."
+      "reasoning": "Accurately notes tuition is low‑thousands, covers classes/labs, and mentions extra fees, aligning with the ground truth. It lacks the specific additional costs (state exam, uniform, background check, medical tests) and payment‑plan information, so completeness is limited, though relevance is high."
+    },
+    {
+      "question": "Do you provide uniforms and textbooks as part of tuition?",
+      "answer": "Some materials might be included. Uniforms and exam fees are often separate. Check with admissions for specifics.",
+      "ground_truth": "Some materials may be included, but uniforms/scrubs and state exam fees are often separate. The exact inclusions vary by cohort and current policy; check the latest details with admissions.",
+      "correctness": 5,
+      "completeness": 4,
+      "relevance": 5,
+      "reasoning": "The answer correctly states that some materials may be included, uniforms and exam fees are usually separate, and advises checking admissions, matching the core ground‑truth. It omits the nuance about cohort/policy variation, hence slightly less complete."
+    },
+    {
+      "question": "What is your refund policy if I withdraw before class starts?",
+      "answer": "Refunds may be available if you cancel before the class begins; after the start, amounts are usually prorated. See the enrollment agreement.",
+      "ground_truth": "Refunds follow state and institutional policy. Students who cancel within the stated window prior to the start date may receive a full or partial refund minus non-refundable fees. After the start date, refunds are typically prorated; refer to the enrollment agreement for specifics.",
+      "correctness": 3,
+      "completeness": 3,
+      "relevance": 5,
+      "reasoning": "The answer mentions refunds before class and prorated refunds after, matching the gist of the ground truth, but omits specifics such as full/partial refunds, non‑refundable fees, and policy sources; thus partially correct and moderately complete, yet fully relevant to the question."
+    },
+    {
+      "question": "Where is the Sacramento campus located and how can I contact the office?",
+      "answer": "1111 Howe Ave, Suite 125, Sacramento, CA 95825. Contact the office by phone during business hours, or via email/web contact form. Check the website for current hours.",
+      "ground_truth": "Sacramento campus: 1111 Howe Ave, Suite 125, Sacramento, CA 95825. The office can be reached by phone during business hours; email and the web contact form are also available. Check the website for current hours.",
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reasoning": "The assistant’s response exactly matches the ground truth, providing the correct address and stating phone, email/web contact form, and checking the website for hours, fully answering both location and contact queries."
     },
     {
       "question": "Do you help with job placement after I pass the CNA exam?",
-      "answer": "No, graduates are on their own for jobs.",
-      "ground_truth": "The school provides career support such as resume workshops, interview tips, and employer connections. While employment isn’t guaranteed, many graduates secure roles at local facilities; outcomes vary by market conditions.",
-      "correctness": 1,
-      "completeness": 1,
+      "answer": "We offer career support such as resume workshops, interview preparation, and employer connections. Employment isn’t guaranteed, but many graduates secure roles at local facilities.",
+      "ground_truth": "Career support is available, including resume workshops, interview preparation, and employer connections. Employment is not guaranteed, but many graduates obtain roles at local facilities; outcomes vary by location and market conditions.",
+      "correctness": 5,
+      "completeness": 4,
       "relevance": 5,
-      "reasoning": "Assistant says no help, contradicting ground truth which says the school offers career support. Thus correctness is low (1). It omits all details of support, so completeness also low (1). However it directly answers the question, so relevance is high (5)."
+      "reasoning": "The assistant’s response accurately reflects the key points—career support and non‑guaranteed employment—with correct details, but omits the nuance about outcomes varying by location and market conditions, making it slightly incomplete yet fully relevant."
     },
     {
-      "question": "Can I use financial aid or a payment plan to cover tuition?",
-      "answer": "We only accept cash in full on the first day.",
-      "ground_truth": "Payment plans are often available. Traditional federal financial aid may not apply, but sponsored programs, workforce grants, or third-party financing can be options. Check with admissions for current options and eligibility.",
-      "correctness": 1,
-      "completeness": 1,
-      "relevance": 2,
-      "reasoning": "Assistant incorrectly claims only cash payment, omitting payment plans and financial aid options in ground truth, making it wrong and incomplete; it only loosely addresses the question."
+      "question": "Can I use financial aid or set up a payment plan?",
+      "answer": "Payment plans are often available; some external programs can help. Contact admissions for options.",
+      "ground_truth": "Payment plans are often available. While federal aid may not apply, sponsored programs, workforce grants, or third-party financing could be options. Contact admissions for the latest offerings and eligibility criteria.",
+      "correctness": 4,
+      "completeness": 3,
+      "relevance": 5,
+      "reasoning": "Assistant correctly states payment plans are often available and advises contacting admissions, but omits the key note that federal aid may not apply and lacks specific alternative aid options (sponsored programs, workforce grants, third‑party financing), reducing completeness while remaining relevant."
+    },
+    {
+      "question": "Are there clinical hours, and where do they take place?",
+      "answer": "Yes. CNA programs include required clinical hours at approved healthcare facilities. Sites and schedules vary by cohort and campus and will be shared before clinicals begin.",
+      "ground_truth": "CNA programs include required clinical hours conducted at approved healthcare facilities. Exact sites and schedules vary by cohort and campus and will be communicated before clinicals begin.",
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reasoning": "Assistant accurately repeats the ground truth, confirming clinical hours exist, specifying they are at approved healthcare facilities, and noting site/schedule variability and pre‑clinical communication."
+    },
+    {
+      "question": "What are the attendance and tardy policies?",
+      "answer": "Attendance is tracked and important. Too many absences or lateness can have consequences; see the handbook.",
+      "ground_truth": "Attendance is tracked and required by regulatory standards. Excessive absences or tardiness may result in probation, make-up requirements, or dismissal, depending on policy. Review the student handbook for details.",
+      "correctness": 5,
+      "completeness": 2,
+      "relevance": 5,
+      "reasoning": "The answer correctly states attendance is tracked and that excessive absences/lateness have consequences, matching the ground truth, but it omits that attendance is required by regulatory standards and the specific consequences (probation, make‑up, dismissal). It also does not note that consequences depend on policy. Thus it is factually correct but incomplete; however it is fully on‑topic."
+    },
+    {
+      "question": "Can I reschedule to a different cohort if something comes up?",
+      "answer": "Please contact admissions to talk about your situation.",
+      "ground_truth": "Rescheduling may be possible subject to availability, timing, and policy. Fees or documentation may be required. Students should contact admissions as early as possible to discuss options.",
+      "correctness": 4,
+      "completeness": 2,
+      "relevance": 5,
+      "reasoning": "The response correctly advises contacting admissions, aligning with the ground truth recommendation, and contains no false statements. However, it omits important details about eligibility, timing, policy constraints, and potential fees, making it incomplete. The answer is directly on-topic, so relevance is high."
+    },
+    {
+      "question": "Do you provide disability accommodations?",
+      "answer": "Reasonable accommodations may be available in line with applicable laws and school policy. Please contact the office to discuss needs and documentation requirements.",
+      "ground_truth": "Reasonable accommodations may be available in accordance with applicable laws and institutional policy. Students should contact the office to discuss needed accommodations and documentation requirements.",
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reasoning": "The response matches the ground truth in meaning, includes both the possibility of accommodations per law and policy and instructs contacting the office for needs and documentation."
+    },
+    {
+      "question": "What steps are required after I complete the program to get certified?",
+      "answer": "You’ll need to pass the state exam and complete any required application steps.",
+      "ground_truth": "Graduates must pass the state competency exam (written and skills) and complete any state-required application steps. The school can provide guidance on scheduling and preparation but cannot guarantee licensure.",
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reasoning": "Answer correctly lists both required steps (state exam and application) matching the ground truth; it omits extra context but includes all necessary steps, fully addresses the question."
     }
   ],
-  "avg_correctness": 1.0,
-  "avg_completeness": 1.0,
-  "avg_relevance": 4.14,
-  "overall_average": 2.05,
+  "avg_correctness": 4.54,
+  "avg_completeness": 3.62,
+  "avg_relevance": 5.0,
+  "overall_average": 4.39,
   "failure_modes": [
-    "low_correctness:7",
-    "low_completeness:7",
-    "low_relevance:1"
+    "low_completeness:2"
   ]
 }

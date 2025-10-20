@@ -12,12 +12,10 @@ class LLMClient:
 		self._client = None
 
 	def _ensure_client(self) -> None:
-		if self.settings.mock_mode:
-			return
 		if self._client is not None:
 			return
 		if not self.settings.nvidia_api_key:
-			raise RuntimeError("NVIDIA_API_KEY is required unless MOCK_MODE is enabled")
+			raise RuntimeError("NVIDIA_API_KEY is required for LLM mode")
 		# Import locally to keep optional dependency flexible
 		from langchain_nvidia_ai_endpoints import ChatNVIDIA  # type: ignore
 
@@ -32,10 +30,7 @@ class LLMClient:
 	def generate_json(self, messages: List[Dict[str, str]], schema_hint: Optional[str] = None) -> Dict[str, Any]:
 		"""
 		Send messages to the LLM and parse a strict JSON object from the response.
-		If MOCK_MODE is enabled, returns an empty dict; caller should handle mock.
 		"""
-		if self.settings.mock_mode:
-			return {}
 
 		self._ensure_client()
 		assert self._client is not None
