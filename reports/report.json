@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "question": "What are the prerequisites for the CNA (Certified Nursing Assistant) program?",
+      "answer": "You need a bachelor’s degree and two references.",
+      "ground_truth": "Prerequisites: government-issued ID, Social Security card (or ITIN), negative TB test within 60 days, background check clearance, and physical exam; no college degree required.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 5,
+      "reasoning": "The answer lists a bachelor’s degree and references, which are not part of the required ID, SSN, TB test, background check, and physical exam; it omits all correct prerequisites. It is therefore incorrect and incomplete, though it attempts to answer the prerequisite question."
+    },
+    {
+      "question": "How long does the CNA program take and what is the weekly schedule?",
+      "answer": "It’s 3 months long, Monday–Friday 9am–5pm only.",
+      "ground_truth": "Typical duration is 4–6 weeks depending on cohort. Common schedules include weekday evenings (e.g., 5:30–9:30pm) and weekends (Sat/Sun). Exact times vary by campus and cohort; confirm on the current schedule.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 5,
+      "reasoning": "Assistant's answer states a 3‑month, 9‑5 weekday schedule, contradicting the ground truth of 4‑6 weeks with evening/weekend classes; thus it is factually wrong and omits key variations, though it addresses the asked topics."
+    },
+    {
+      "question": "What is the total tuition for the CNA program and what does it include?",
+      "answer": "It’s free if you sign up this week only.",
+      "ground_truth": "Tuition is typically in the low-thousands USD and generally includes instruction and lab. Extra costs may include state exam fees, uniforms, background check, physical/TB test. Financial assistance or payment plans may be available; confirm current pricing.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 3,
+      "reasoning": "The answer incorrectly claims tuition is free and provides no info on what is included, contrary to ground truth that tuition is low‑thousands and includes instruction and lab. It fails to mention extra costs, so it is factually wrong, incomplete, though loosely relevant to tuition."
+    },
+    {
+      "question": "What is your refund policy if I withdraw before the class starts?",
+      "answer": "No refunds are offered at any time.",
+      "ground_truth": "Refunds follow state and institutional policy. Generally, students who cancel within a specified window before start may receive a partial or full refund minus non-refundable fees. After the start date, refunds are prorated or may be limited. See the enrollment agreement for exact terms.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 4,
+      "reasoning": "Assistant says no refunds ever, contradicting ground truth which allows partial/full refunds before start per policies. It omits policy windows, fees, and prorating, so is incorrect and incomplete. It does address the refund question, making it somewhat relevant despite being wrong."
+    },
+    {
+      "question": "Where is the Sacramento campus located and how do I contact the office?",
+      "answer": "It’s at 123 Unknown Rd; we don’t take calls.",
+      "ground_truth": "Sacramento campus: 1111 Howe Ave, Suite 125, Sacramento, CA 95825. Main phone is available during business hours; email and web contact form are also supported. Verify current contact hours on the website.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 5,
+      "reasoning": "The response gives an incorrect address and claims no phone contact, missing the correct location and all contact methods, making it inaccurate and incomplete despite addressing the asked topics."
+    },
+    {
+      "question": "Do you help with job placement after I pass the CNA exam?",
+      "answer": "No, graduates are on their own for jobs.",
+      "ground_truth": "The school provides career support such as resume workshops, interview tips, and employer connections. While employment isn’t guaranteed, many graduates secure roles at local facilities; outcomes vary by market conditions.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 5,
+      "reasoning": "Assistant says no help, contradicting ground truth which says the school offers career support. Thus correctness is low (1). It omits all details of support, so completeness also low (1). However it directly answers the question, so relevance is high (5)."
+    },
+    {
+      "question": "Can I use financial aid or a payment plan to cover tuition?",
+      "answer": "We only accept cash in full on the first day.",
+      "ground_truth": "Payment plans are often available. Traditional federal financial aid may not apply, but sponsored programs, workforce grants, or third-party financing can be options. Check with admissions for current options and eligibility.",
+      "correctness": 1,
+      "completeness": 1,
+      "relevance": 2,
+      "reasoning": "Assistant incorrectly claims only cash payment, omitting payment plans and financial aid options in ground truth, making it wrong and incomplete; it only loosely addresses the question."
+    }
+  ],
+  "avg_correctness": 1.0,
+  "avg_completeness": 1.0,
+  "avg_relevance": 4.14,
+  "overall_average": 2.05,
+  "failure_modes": [
+    "low_correctness:7",
+    "low_completeness:7",
+    "low_relevance:1"
+  ]
+}
