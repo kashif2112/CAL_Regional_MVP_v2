@@ -1,0 +1,5 @@
+python-dotenv>=1.0.1
+pydantic>=2.6,<3.0
+langchain-nvidia-ai-endpoints>=0.2.2
+pytest>=8.0
+
